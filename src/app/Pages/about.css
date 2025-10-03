@@ -1,0 +1,42 @@
+
+        /* Custom Fonts defined for Tailwind */
+        .font-script {
+            font-family: 'Allura', cursive;
+        }
+        .font-serif-elegant {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        /* Custom Colors based on the user's UI screenshot */
+        .bg-peach-light { background-color: #FAD9C5; }
+        .bg-terracotta { background-color: #E39785; }
+        .text-terracotta { color: #E39785; }
+        .text-deep-brown { color: #5C3A30; }
+
+        /* Background gradient for a soft, glowing effect */
+        .romantic-bg {
+            background: radial-gradient(circle at 10% 80%, rgb(248, 207, 181) 0%, rgba(250, 217, 197, 1) 40%, rgba(245, 180, 150, 1) 100%);
+        }
+
+        /* Delicate line SVG for romantic dividers and accents */
+        .decorative-line-svg {
+            height: 10px;
+            width: 100px;
+            fill: none;
+            stroke: #E39785;
+            stroke-width: 1;
+            stroke-linecap: round;
+        }
+
+        /* Custom image stacking positioning (for desktop view) */
+        @media (min-width: 1024px) {
+            .image-stack-container {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+            }
+            .img-1 { transform: rotate(-8deg) translateX(-20px) translateY(10px); z-index: 30; }
+            .img-2 { transform: rotate(4deg) translateX(30px) translateY(-50px); z-index: 20; }
+            .img-3 { transform: rotate(12deg) translateX(10px) translateY(50px); z-index: 10; }
+        }
